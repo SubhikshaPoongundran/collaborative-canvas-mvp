@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Collaborative Canvas — MVP</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="topbar">
+<div class="brand">🎨 Collaborative Canvas</div>
+<div class="toolbar">
+<button id="tool-brush" class="btn active">Brush</button>
+<button id="tool-eraser" class="btn">Eraser</button>
+<label>Color <input type="color" id="color" value="#1f6feb"></label>
+<label>Width <input type="range" id="width" min="1" max="30" value="4"></label>
+<button id="undo" class="btn">Undo</button>
+<button id="redo" class="btn">Redo</button>
+</div>
+<div id="presence" class="presence"></div>
+</header>
+
+
+<div class="stage">
+<canvas id="board"></canvas>
+<div id="cursors" class="cursors"></div>
+</div>
+
+
+<script src="./main.js"></script>
+</body>
+</html>
+```html
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Collaborative Canvas — MVP</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="topbar">
+<div class="brand">🎨 Collaborative Canvas</div>
+<div class="toolbar">
+<label>Color <input type="color" id="color" value="#1f6feb"></label>
+<label>Width <input type="range" id="width" min="1" max="30" value="4"></label>
+</div>
+<div id="presence" class="presence"></div>
+</header>
+
+
+<div class="stage">
+<canvas id="board"></canvas>
+<div id="cursors" class="cursors"></div>
+</div>
+
+
+<script src="./main.js"></script>
+</body>
+</html>
